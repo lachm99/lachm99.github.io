@@ -5,7 +5,7 @@ permalink: /contact
 ---
 
 I'd love to hear from you!  
-Shoot me an email at [lachlanmac99@gmail.com](mailto:lachlanmac99@gmail.com), or use a link in the sidebar.
+Shoot me an email at [redacted], or use a link in the sidebar.
 
 
 
